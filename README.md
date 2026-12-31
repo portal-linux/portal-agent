@@ -1,6 +1,6 @@
 # portal-agent
 
-The in-guest agent for [Portal](https://github.com/portal-project/portal), which runs Linux
+The in-guest agent for [Portal](https://github.com/portal-linux/portal), which runs Linux
 distros on Apple Silicon Macs via Apple's Virtualization.framework.
 
 portal-agent runs inside the Linux VM and communicates with the macOS host over a vsock

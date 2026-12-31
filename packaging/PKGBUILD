@@ -1,14 +1,14 @@
-# Maintainer: Kamal Dhital <kamal@recruitablehr.com>
+# Maintainer: Kamal Dhital <158161693+dhitalkamal@users.noreply.github.com>
 pkgname=portal-agent
 pkgver=0.1.0
 pkgrel=1
 pkgdesc="In-guest agent for Portal: vsock JSON-RPC bridge for clipboard, display, and Wayland integration"
 arch=('aarch64' 'x86_64')
-url="https://github.com/portal-project/portal-agent"
+url="https://github.com/portal-linux/portal-agent"
 license=('Apache')
 depends=('gcc-libs')
 makedepends=('cargo')
-source=("$pkgname-$pkgver.tar.gz::https://github.com/portal-project/portal-agent/archive/v$pkgver.tar.gz")
+source=("$pkgname-$pkgver.tar.gz::https://github.com/portal-linux/portal-agent/archive/v$pkgver.tar.gz")
 sha256sums=('SKIP')
 
 build() {
